@@ -1,0 +1,15 @@
+create table if not exists wealth_custom_compliance_evidence(
+evidence_id bigint not null,
+rule_id bigint null,
+assessment_id bigint null,
+evidence_name varchar(255) null,
+evidence_type varchar(255) null,
+document_reference varchar(255) null,
+storage_location varchar(255) null,
+submitted_by varchar(255) null,
+submitted_date varchar(255) null,
+verified_by varchar(255) null,
+verified_date varchar(255) null,
+verification_status varchar(255) null,
+expiry_date varchar(255) null,
+constraint wealth_custom_compliance_evidence_pk primary key(evidence_id));

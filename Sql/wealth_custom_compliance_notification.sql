@@ -1,0 +1,15 @@
+create table if not exists wealth_custom_compliance_notification(
+notification_id bigint not null,
+rule_id bigint null,
+recipient_id varchar(255) null,
+recipient_role varchar(255) null,
+notification_type varchar(255) null,
+notification_channel varchar(255) null,
+notification_subject varchar(255) null,
+notification_message varchar(255) null,
+trigger_event varchar(255) null,
+sent_date varchar(255) null,
+acknowledged_date varchar(255) null,
+delivery_status varchar(255) null,
+priority varchar(255) null,
+constraint wealth_custom_compliance_notification_pk primary key(notification_id));
